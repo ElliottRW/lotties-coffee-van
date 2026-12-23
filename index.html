@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lottie's Coffee Van, Ripon</title>
+<meta name="description" content="Coffee, tea, hot chocolate and cookies from a vintage Citroën van at Hell Wath, Ripon. Open Tuesday to Friday 7.30am to 1.30pm, Saturday and Sunday 9am to 1pm.">
+<meta name="theme-color" content="#8db4d1">
+<meta property="og:title" content="Lottie's Coffee Van, Ripon">
+<meta property="og:description" content="Coffee, tea and homemade treats from a vintage van at Hell Wath. Tue to Fri 7.30am to 1.30pm, Sat and Sun 9am to 1pm.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<!-- Facebook needs full addresses here. Update them if the site moves. -->
+<link rel="canonical" href="https://elliottrw.github.io/lotties-coffee-van/">
+<meta property="og:url" content="https://elliottrw.github.io/lotties-coffee-van/">
+<meta property="og:image" content="https://elliottrw.github.io/lotties-coffee-van/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Drawing of Lottie's slate-blue vintage coffee van with two dogs waiting beside it">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b3d4c'/%3E%3Cpath d='M7 11h15v8a6 6 0 0 1-6 6h-3a6 6 0 0 1-6-6z' fill='%23fff'/%3E%3Cpath d='M22 13h2a3 3 0 0 1 0 7h-2' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Cabin:wght@400;600;700&display=swap">
+
+<!-- Lets Google show the opening times and phone number in search results.
+     If the times change, change them here as well as in the "times" section. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Lottie's Coffee Van",
+  "telephone": "+447837235872",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Hell Wath Lane",
+    "addressLocality": "Ripon",
+    "addressRegion": "North Yorkshire",
+    "postalCode": "HG4 2SE",
+    "addressCountry": "GB"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 54.1243605, "longitude": -1.5416546 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:30", "closes": "13:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "09:00", "closes": "13:00" }
+  ],
+  "sameAs": ["https://www.facebook.com/lottiesripon", "https://www.instagram.com/lotties_coffee_van"]
+}
+</script>
+
+<style>
+:root{
+  color-scheme:light;
+  --ink:#1b2933; --slate:#2b3d4c; --van:#445c70; --board:#20262a;
+  --pink:#f4c3c8; --copper:#d4571f; --white:#fff;
+  --display:"Berkshire Swash",Georgia,serif;
+  --gutter:max(5vw,18px);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.55 Cabin,"Gill Sans",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+ul{padding:0;list-style:none}
+h1,h2{font-family:var(--display);font-weight:400;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}
+a{color:inherit}
+a[href^="tel:"]{white-space:nowrap}
+a:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin-inline:auto}
+.band{padding:clamp(48px,7vw,88px) var(--gutter)}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--slate);color:var(--white)}
+.button:hover{background:#17242e}
+.button.light{background:var(--white);color:var(--ink)}
+.button.light:hover{background:#e6eef3}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(#8db4d1 0,#c3d4dd 42%,#f7d9cd 78%,#fbe6d6 100%)}
+header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px var(--gutter)}
+.brand{font:400 27px/1 var(--display);text-decoration:none}
+nav{display:flex;align-items:center;gap:6px}
+nav a{padding:11px 13px;font-weight:600;text-decoration:none}
+nav .icon{display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:50%}
+nav .icon:hover{background:rgba(255,255,255,.5)}
+nav .icon svg{width:24px;height:24px}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.intro{padding:clamp(20px,3.4vw,46px) var(--gutter) 0;position:relative;z-index:1}
+.intro p{max-width:33ch;margin:16px 0 24px;font-size:clamp(18px,1.7vw,21px);line-height:1.45}
+h1{font-size:clamp(44px,6vw,76px)}
+.buttons{display:flex;flex-wrap:wrap;gap:12px}
+.scene{display:block;width:100%;height:auto;margin-top:clamp(-250px,-15vw,-90px)}
+
+/* Opening times */
+.times{background:var(--slate);color:var(--white)}
+.times dl{display:grid;grid-template-columns:1.25fr 1.1fr .7fr;gap:28px clamp(24px,5vw,72px);margin:30px 0 32px}
+.times dt{font-weight:600;font-size:19px}
+.times .hours{font:400 clamp(32px,4.1vw,50px)/1.15 var(--display);color:var(--pink);margin:4px 0 6px;white-space:nowrap}
+.times a{text-underline-offset:4px}
+
+/* Menu: modelled on the framed chalkboards on the van's serving side */
+.menu{background:#d7e1e8}
+.boards{display:grid;grid-template-columns:1.55fr 1fr;gap:26px;margin-top:32px}
+.board{background:var(--board);color:#f5f3ee;border:14px solid var(--van);border-radius:5px;box-shadow:inset 0 0 0 2px #151a1d,0 10px 0 -2px #b3c3cf;padding:clamp(22px,3vw,38px)}
+.board h3{font:400 29px/1.1 var(--display);color:var(--pink);margin-bottom:12px}
+.board h3:not(:first-child){margin-top:28px}
+.board li{font-size:20px;line-height:1.3;padding:6px 0}
+.two{columns:2;column-gap:28px}
+.two li{break-inside:avoid}
+.sign p{font-size:20px;line-height:1.4;padding:18px 0;border-top:2px solid #59646b}
+.sign p:last-child{padding-bottom:0}
+
+/* Dogs */
+.dogs{background:var(--pink);padding-block:0}
+.dogs .wrap{display:grid;grid-template-columns:1fr minmax(240px,420px);align-items:end;gap:24px clamp(24px,6vw,80px)}
+.dogs .words{align-self:center;padding-block:clamp(44px,6vw,76px)}
+.dogs p{max-width:46ch;margin-top:14px;font-size:19px}
+.dogs svg{display:block;width:100%;height:auto}
+
+/* Find us */
+.place{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(26px,4.5vw,64px);align-items:center}
+.place iframe{display:block;width:100%;height:clamp(320px,40vw,470px);border:0;border-radius:8px;background:#d7e1e8}
+address{font-style:normal;font-size:20px;line-height:1.45;margin:16px 0 14px}
+.place .button{margin-top:22px}
+
+/* Follow */
+.follow{background:#b94714;color:var(--white)}
+.follow .wrap{display:grid;grid-template-columns:1fr auto;gap:26px 48px;align-items:center}
+.follow p{max-width:48ch;margin-top:12px;font-size:19px}
+.follow svg{width:22px;height:22px;margin-right:10px;flex:none}
+footer{background:var(--slate);color:var(--white);padding:30px var(--gutter)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 30px}
+footer a{display:inline-block;padding-block:8px}
+
+/* Below this the van would slide up under the buttons. */
+@media(max-width:1000px){.scene{margin-top:-6vw}}
+@media(max-width:760px){
+  nav a:not(.keep){display:none}
+  header{gap:8px}
+  nav{gap:0;margin-right:-10px}
+  nav a:not(.icon){padding-inline:6px;white-space:nowrap}
+  .intro p{max-width:30ch}
+  /* The scene is wider than a phone, so shift it to keep the van centred. */
+  .scene{width:196vw;max-width:none;margin:-14vw 0 0 -76.5vw}
+  .intro .button{padding-inline:17px}
+  .times dl,.boards,.place,.follow .wrap{grid-template-columns:minmax(0,1fr)}
+  .times .hours{font-size:39px}
+  .two{column-gap:14px}
+  .board{padding-inline:18px}
+  .dogs .wrap{grid-template-columns:minmax(0,1fr)}
+  .dogs .words{padding-bottom:0}
+  .dogs svg{max-width:300px;margin-inline:auto}
+  .follow .buttons .button{flex:1 1 200px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- Shared by the header and the "See what Lottie's up to" section -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M14 22v-8h3l.5-4H14V7.500c0-1.100.4-1.900 2-1.900h1.700V2.200C17.400 2.100 16.400 2 15.200 2 12.500 2 10.500 3.700 10.500 6.900V10h-3v4h3v8z"/></symbol>
+  <symbol id="instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/><path d="M17.300 6.700h.01" stroke-width="3" stroke-linecap="round"/></g></symbol>
+</svg>
+
+<div class="hero">
+  <header>
+    <a class="brand" href="#top">Lottie's</a>
+    <nav aria-label="Main">
+      <a class="keep" href="#times">Opening times</a>
+      <a href="#menu">Menu</a>
+      <a href="#find">Find us</a>
+      <a class="keep icon" href="https://www.facebook.com/lottiesripon" aria-label="Lottie's on Facebook"><svg aria-hidden="true"><use href="#facebook"/></svg></a>
+      <a class="keep icon" href="https://www.instagram.com/lotties_coffee_van" aria-label="Lottie's on Instagram"><svg aria-hidden="true"><use href="#instagram"/></svg></a>
+    </nav>
+  </header>
+
+  <div class="intro" id="top">
+    <h1>Lottie's Coffee Van</h1>
+    <p>Fresh coffee, homemade treats and a warm welcome from a vintage Citroën at Hell Wath, Ripon.</p>
+    <div class="buttons">
+      <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Lottie%27s+Coffee+Van%2C+Hell+Wath+Lane%2C+Ripon+HG4+2SE">Get directions</a>
+      <a class="button light" href="tel:+447837235872">Call 07837 235872</a>
+    </div>
+  </div>
+
+  <svg class="scene" viewBox="0 0 1440 560" role="img" aria-label="Drawing of a slate-blue vintage Citroën van with its serving hatch open and bunting up, and two dogs waiting beside it">
+    <defs>
+      <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffdc9a"/><stop offset="1" stop-color="#e8934f"/></linearGradient>
+      <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7fafb"/><stop offset="1" stop-color="#b4c3cd"/></linearGradient>
+      <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9f3f7"/><stop offset="1" stop-color="#96b5c8"/></linearGradient>
+      <linearGradient id="path" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b7aeab"/><stop offset="1" stop-color="#8f8a8c"/></linearGradient>
+      <pattern id="ribs" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 2h12" stroke="#6d879b" stroke-width="2"/><path d="M0 5h12" stroke="#33485a" stroke-width="3"/></pattern>
+      <pattern id="boards" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M1 0v30" stroke="#33485a" stroke-width="2"/></pattern>
+      <clipPath id="hatch"><rect x="690" y="196" width="362" height="136"/></clipPath>
+      <g id="dog">
+        <path d="M30 122Q2 124 3 100" fill="none" stroke="var(--d)" stroke-width="10" stroke-linecap="round"/>
+        <path d="M26 130Q12 98 34 68Q46 44 60 36L86 48Q92 88 86 130Z" fill="var(--c)"/>
+        <path d="M22 130Q14 90 44 88Q66 94 62 130Z" fill="var(--d)"/>
+        <path d="M70 72h15v50q12 0 13 8H70Z" fill="var(--c)"/>
+        <path d="M70 72q-5 28 0 58" fill="none" stroke="var(--d)" stroke-width="3"/>
+        <path d="M58 24Q62 4 82 6Q96 8 99 22L114 27Q120 33 114 40Q104 48 90 46Q80 56 64 48Q55 38 58 24Z" fill="var(--c)"/>
+        <path d="M66 10Q46 20 49 48Q53 63 65 58Q77 42 76 18Q73 9 66 10Z" fill="var(--d)"/>
+        <circle cx="90" cy="22" r="3" fill="#1b1512"/><ellipse cx="115" cy="29" rx="5" ry="4.500" fill="#1b1512"/>
+        <path d="M94 41Q104 42 110 37" fill="none" stroke="#1b1512" stroke-width="2" stroke-linecap="round"/>
+        <path d="M58 53Q72 62 87 52L88 61Q72 71 55 62Z" fill="var(--s)"/>
+      </g>
+    </defs>
+
+    <!-- Low winter sun, far hills and the playing field -->
+    <circle cx="330" cy="352" r="40" fill="#fff4de"/>
+    <path d="M0 372Q200 318 430 356T900 338T1440 352V480H0Z" fill="#b7c3c9"/>
+    <path d="M0 402Q260 362 560 392T1080 376T1440 390V500H0Z" fill="#96ab9f"/>
+    <g fill="none" stroke="#5e6d6c" stroke-linecap="round">
+      <path d="M96 432V300M96 372L62 330M96 356L132 308M96 334L76 300M112 336L114 298M78 350L54 344" stroke-width="6"/>
+      <path d="M1372 432V286M1372 366L1332 318M1372 346L1410 296M1372 322L1352 280M1392 320L1394 278M1350 340L1322 338" stroke-width="7"/>
+    </g>
+    <path d="M196 428V388H270V428" fill="none" stroke="#fff" stroke-width="4"/>
+    <path d="M0 428Q360 408 760 424T1440 420V560H0Z" fill="#7c9685"/>
+    <g stroke="#66564c" stroke-width="5"><path d="M0 432H620M0 450H620M1240 432H1440M1240 450H1440"/><path d="M30 420v46M140 420v46M250 420v46M360 420v46M470 420v46M1270 420v46M1385 420v46" stroke-width="8"/></g>
+    <path d="M0 476Q500 462 1440 470V560H0Z" fill="url(#path)"/>
+
+    <!-- The van -->
+    <g transform="translate(150 0)">
+      <path d="M452 480H1112L1078 502H494Z" fill="#6c686c"/>
+      <path d="M474 446L470 342Q470 304 500 296L548 282L570 176H1092V446Z" fill="#445c70"/>
+      <path d="M650 176H1092V446H650ZM474 446L470 342Q470 318 484 306L650 306V446Z" fill="url(#ribs)" opacity=".75"/>
+      <path d="M556 184Q562 146 614 140H1066Q1098 142 1100 184Z" fill="url(#roof)"/>
+      <path d="M556 184H1100V191H554Z" fill="#33485a"/>
+      <!-- cab -->
+      <path d="M578 202H640V280H561Z" fill="url(#glass)" stroke="#2b3d4c" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M600 205L580 277H594L616 205Z" fill="#fff" opacity=".6"/>
+      <path d="M556 312H646V398Q622 400 612 384Q596 356 556 350Z" fill="#aebccb"/>
+      <path d="M556 326H646M556 341H646M588 356H646M606 371H646M614 386H646" stroke="#8a9cae" stroke-width="2"/>
+      <path d="M651 190V442M553 284V360" stroke="#2b3d4c" stroke-width="4"/>
+      <path d="M624 298h18" stroke="#e8eef1" stroke-width="6" stroke-linecap="round"/>
+      <!-- serving hatch -->
+      <rect x="684" y="190" width="374" height="146" fill="#2b3d4c"/>
+      <g clip-path="url(#hatch)">
+        <rect x="690" y="196" width="362" height="136" fill="url(#glow)"/>
+        <path d="M690 262H1052" stroke="#a85a2c" stroke-width="6"/>
+        <!-- espresso machine -->
+        <path d="M846 268h118v64H846Z" fill="#6f7d86"/><path d="M840 256h130v18H840Z" fill="#e4eaed"/>
+        <path d="M850 326h110v6H850Z" fill="#e4eaed"/><path d="M872 288h22v9h-22ZM916 288h22v9h-22Z" fill="#20262a"/>
+        <path d="M876 297v7M934 297v7" stroke="#20262a" stroke-width="5"/><path d="M874 312h18l-2 14h-14ZM918 312h18l-2 14h-14Z" fill="#fff"/>
+        <path d="M856 238h16v18h-16ZM878 238h16v18h-16ZM900 238h16v18h-16Z" fill="#fff"/>
+        <!-- grinder, jars and crate -->
+        <path d="M806 256h26l-6 26h-14Z" fill="#4a3a33"/><path d="M808 282h22v50h-22Z" fill="#20262a"/>
+        <g><path d="M978 296h22v36h-22ZM1004 290h22v42h-22ZM1030 298h20v34h-20Z" fill="#ead9bd"/><path d="M978 296h22v13h-22ZM1004 290h22v15h-22ZM1030 298h20v12h-20Z" fill="#a0602f"/></g>
+        <path d="M698 294h92v38h-92Z" fill="#b9814c"/><path d="M698 306h92M698 319h92" stroke="#8a5a30" stroke-width="3"/>
+        <path d="M708 294l4-20h18l2 20ZM736 294l3-26h20l2 26ZM766 294l2-16h14l2 16Z" fill="#dcb98c"/>
+      </g>
+      <!-- counter, glass case and chalkboards -->
+      <path d="M662 346H1082V446H662Z" fill="#4d667a"/><path d="M662 346H1082V446H662Z" fill="url(#boards)"/>
+      <path d="M672 332H1072V346H672Z" fill="#c98e55"/><path d="M672 343H1072V350H672Z" fill="#8a5a30"/>
+      <path d="M692 362h100v62H692Z" fill="#2b3d4c"/><path d="M698 368h88v50h-88Z" fill="#20262a"/>
+      <text x="742" y="399" text-anchor="middle" font-family="Berkshire Swash,Georgia,serif" font-size="24" fill="#fff">Lottie's</text>
+      <path d="M716 409h52" stroke="#f4c3c8" stroke-width="2" stroke-linecap="round"/>
+      <path d="M808 362h108v62H808Z" fill="#f2f6f8"/><path d="M814 368h96v50h-96Z" fill="#f6d5ab"/>
+      <path d="M814 394h96" stroke="#fff" stroke-width="3"/>
+      <path d="M820 384h18v10h-18ZM844 380h20v14h-20ZM870 384h16v10h-16Z" fill="#6a3d24"/>
+      <g fill="#c07a3e"><ellipse cx="832" cy="413" rx="13" ry="5"/><ellipse cx="862" cy="413" rx="13" ry="5"/><ellipse cx="892" cy="413" rx="13" ry="5"/></g>
+      <path d="M828 368h16l-18 50h-12v-10Z" fill="#fff" opacity=".45"/>
+      <!-- takeaway cup with steam -->
+      <path d="M760 306h20l-3 26h-14Z" fill="#fff"/><path d="M757 301h26v7h-26Z" fill="#d4571f"/>
+      <path d="M766 294q-6-8 0-15t0-15M775 294q-6-8 0-15t0-15" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+      <!-- raised hatch lid, lights and bunting -->
+      <path d="M676 196L660 160H1082L1066 196Z" fill="#2b3d4c"/><path d="M660 160H1082L1079 167H663Z" fill="#6d879b"/>
+      <path d="M678 197Q870 226 1064 197" fill="none" stroke="#fff" stroke-width="3"/>
+      <g>
+        <path d="M694 199l30 4-18 29Z" fill="#fff"/><path d="M732 204l30 4-17 29Z" fill="#e88f9f"/>
+        <path d="M770 207l30 3-16 29Z" fill="#a9c6da"/><path d="M808 210l30 1-15 30Z" fill="#f4c3c8"/>
+        <path d="M846 211h31l-15 30Z" fill="#fff"/><path d="M885 211l30-1-14 30Z" fill="#e88f9f"/>
+        <path d="M923 210l30-3-13 31Z" fill="#a9c6da"/><path d="M961 207l30-4-12 31Z" fill="#f4c3c8"/>
+        <path d="M999 203l30-4-11 31Z" fill="#fff"/>
+      </g>
+      <!-- front end and wheels -->
+      <path d="M482 334L540 318V340L480 356Z" fill="#2b3d4c" opacity=".35"/>
+      <circle cx="480" cy="352" r="19" fill="#2b3d4c"/><circle cx="478" cy="352" r="15" fill="#fff4cf"/><circle cx="474" cy="347" r="5" fill="#fff"/>
+      <path d="M508 446Q508 376 570 374Q632 376 636 446Z" fill="#33485a"/><path d="M922 446Q924 378 984 376Q1044 378 1046 446Z" fill="#33485a"/>
+      <path d="M458 434H526V449H462Q456 442 458 434ZM1040 438H1104V449H1040Z" fill="#e1e8ec"/>
+      <g id="wheel"><circle cx="572" cy="440" r="46" fill="#22272b"/><circle cx="572" cy="440" r="29" fill="#d4571f"/><circle cx="572" cy="440" r="17" fill="#e8eef1"/><circle cx="569" cy="437" r="7" fill="#fff"/></g>
+      <use href="#wheel" x="412"/>
+      <path d="M1088 372h12v26h-12Z" fill="#c23b2c"/>
+    </g>
+
+    <!-- Two regulars -->
+    <ellipse cx="452" cy="509" rx="66" ry="8" fill="#6c686c"/><ellipse cx="545" cy="516" rx="48" ry="7" fill="#6c686c"/>
+    <use href="#dog" x="400" y="380" style="--c:#7a4a31;--d:#55301f;--s:#d4571f"/>
+    <use href="#dog" transform="translate(508 420) scale(.73)" style="--c:#f3e5cd;--d:#d6bd97;--s:#445c70"/>
+
+    <!-- Outdoor table -->
+    <g transform="translate(1296 0)">
+      <ellipse cx="50" cy="514" rx="70" ry="8" fill="#6c686c"/>
+      <path d="M50 432V510M50 508L24 514M50 508L76 514" stroke="#2b3d4c" stroke-width="7" stroke-linecap="round"/>
+      <path d="M-8 422H108V434H-8Z" fill="#c98e55"/><path d="M-8 431H108V436H-8Z" fill="#8a5a30"/>
+      <path d="M22 396h22l-3 26H25ZM62 396h22l-3 26H65Z" fill="#fff"/><path d="M19 391h28v7H19ZM59 391h28v7H59Z" fill="#445c70"/>
+    </g>
+  </svg>
+</div>
+
+<main>
+  <section class="band times" id="times">
+    <div class="wrap">
+      <h2>Opening times</h2>
+      <dl>
+        <div><dt>Tuesday to Friday</dt><dd class="hours">7.30am – 1.30pm</dd></div>
+        <div><dt>Saturday and Sunday</dt><dd class="hours">9am – 1pm</dd></div>
+        <div><dt>Monday</dt><dd class="hours">Closed</dd></div>
+      </dl>
+      <p>Times can change. <a href="https://www.facebook.com/lottiesripon">Check Facebook for the latest</a>.</p>
+    </div>
+  </section>
+
+  <section class="band menu" id="menu">
+    <div class="wrap">
+      <h2>On the board</h2>
+      <div class="boards">
+        <div class="board">
+          <h3>Coffee</h3>
+          <ul class="two">
+            <li>Flat white</li><li>Latte</li><li>Americano</li><li>Cappuccino</li>
+            <li>Mocha</li><li>Matcha</li><li>Espresso</li><li>Iced coffee</li>
+          </ul>
+          <h3>Tea and hot chocolate</h3>
+          <ul class="two"><li>Hot chocolate</li><li>Yorkshire tea</li><li>Speciality tea</li></ul>
+        </div>
+        <div class="board sign">
+          <h3>Did you know?</h3>
+          <p>Lottie makes boxes of cookies, perfect for gifts.</p>
+          <p>She takes orders for events and celebrations too.</p>
+          <p>Just ask for details, or call <a href="tel:+447837235872">07837 235872</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dogs">
+    <div class="wrap">
+      <div class="words">
+        <h2>Dogs are regulars here</h2>
+        <p>Stop off before or after your walk round Hell Wath. There are seats outside, so you can have your coffee together.</p>
+      </div>
+      <svg viewBox="0 0 250 150" aria-hidden="true">
+        <use href="#dog" transform="translate(6 6) scale(1.12)" style="--c:#7a4a31;--d:#55301f;--s:#b94714"/>
+        <use href="#dog" transform="translate(142 46) scale(.81)" style="--c:#fbf1de;--d:#dcc5a1;--s:#445c70"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="band" id="find">
+    <div class="wrap place">
+      <iframe title="Map showing Lottie's Coffee Van in Ripon" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d552.6867241859992!2d-1.5413884071026005!3d54.12427961102589!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487ead1bcc1dad9b%3A0x754de9c0c79864f5!2sLottie's%20Coffee%20Van!5e0!3m2!1sen!2suk!4v1798015319636!5m2!1sen!2suk" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <div>
+        <h2>Find the van</h2>
+        <address>Hell Wath Lane<br>Ripon<br>HG4 2SE</address>
+        <p>Call Lottie on <a href="tel:+447837235872"><strong>07837 235872</strong></a></p>
+        <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Lottie%27s+Coffee+Van%2C+Hell+Wath+Lane%2C+Ripon+HG4+2SE">Get directions</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band follow" id="follow">
+    <div class="wrap">
+      <div>
+        <h2>See what Lottie's up to</h2>
+        <p>News from the van, fresh bakes and plenty of dogs.</p>
+      </div>
+      <div class="buttons">
+        <a class="button light" href="https://www.facebook.com/lottiesripon"><svg aria-hidden="true"><use href="#facebook"/></svg>Facebook</a>
+        <a class="button light" href="https://www.instagram.com/lotties_coffee_van"><svg aria-hidden="true"><use href="#instagram"/></svg>Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="brand">Lottie's</span>
+    <a href="tel:+447837235872">07837 235872</a>
+  </div>
+</footer>
+
+</body>
+</html>
